@@ -1,0 +1,82 @@
+# Configuration of the Perspective 2 pipeline. Relative paths refer to the export root (this folder).
+paths:
+  workdir: work                              # all intermediate and result files (git-ignored)
+  input: data/questions.xlsx                 # your input file (.xlsx or .csv); not part of the repository
+  codebook: codebook/codebook_de.yaml        # frozen codebook (input of step 4)
+  code_prompt: prompts/code_prompt_de.md     # coding prompt (German), used verbatim
+  reference_coding: data/reference_coding.csv  # reference coding of the validation sample (input of step 5)
+
+input:
+  sheet: null                # null = first sheet (xlsx only)
+  session_col: id            # column with the session identifier
+  question_col: question     # column with the question text
+  context_window: 3          # preceding questions of the same session given as context in step 4
+
+seed: 20261128               # random seed (validation draw, numpy/random) and UMAP random_state
+
+validation_sample:
+  size: 100                  # at most one question per session
+
+# OpenAI-compatible endpoint (credentials only via environment variables / .env) and call behaviour
+api:
+  base_url_env: OPENAI_BASE_URL
+  api_key_env: OPENAI_API_KEY
+  timeout_seconds: 180
+  max_retries: 10            # attempts including the first one
+  backoff_base_seconds: 3.0
+  backoff_max_seconds: 60
+  context_window: 128000     # used only to truncate over-long prompts
+  chars_per_token: 3.5       # heuristic token estimate (no tokenizer download)
+
+lloom:
+  expected_version: "0.8.2.1"
+  model: gpt-oss-120b        # LLooM model; the environment variable named below overrides it
+  model_env: MODEL_LLOOM
+  system_prompt: "You are a helpful assistant who helps with identifying patterns in text examples."
+  seed_term: "knowledge domain an expert advisory service would need to answer the question"
+  filter_n_quotes: 1
+  summ_n_bullets: 1
+  synth_n_concepts: 5
+  min_cluster_sizes: [20, 30, 50]   # one Cluster/Synthesize/Review pass each; Distill runs once
+  max_failed_share: 0.05     # abort if more LLM calls of an operator finally fail
+  call:                      # call behaviour of the LLooM model
+    temperature: 0
+    rate_limit: [10, 3]      # LLooM semantics: (requests, seconds to wait) per batch
+    min_interval_seconds: 0.5
+    max_concurrency: 3
+
+embedding:
+  name: sentence-transformers/paraphrase-multilingual-mpnet-base-v2   # downloaded once from Hugging Face
+  batch_size: 64
+  device: null               # null = sentence-transformers default
+
+coding:                       # defaults for all runs; a run's own block overrides them
+  temperature: 0
+  max_tokens: 800
+  json_mode: auto             # auto (probe once) | on | off
+  max_concurrency: 2
+  min_interval_seconds: 3
+  max_missing_share: 0.05     # coding status "needs_attention" above this share
+  runs:
+    - id: main
+      role: main
+      model: gpt-5.5
+      model_env: MODEL_CODING
+      reasoning_effort: low
+      temperature: null         # null = parameter not sent (reasoning model default)
+      max_tokens: 4000
+      max_tokens_param: max_completion_tokens
+    - id: gptoss
+      role: comparison
+      model: gpt-oss-120b
+      model_env: MODEL_CODING_GPTOSS
+      max_tokens: 4000          # reasoning models need more output tokens
+    - id: mistral
+      role: comparison
+      model: mistral-small-4-119b
+      model_env: MODEL_CODING_MISTRAL
+
+validation:
+  alpha_reliable: 0.80
+  alpha_provisional: 0.667
+  min_positives: 5            # fewer positive reference codes: "not assessable"

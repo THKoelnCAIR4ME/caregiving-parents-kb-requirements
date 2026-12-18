@@ -1,0 +1,11 @@
+# FICTIONAL reference coding (ausgedacht) for the validation sample drawn from questions_example.csv with seed 20261128.
+# Columns: question_id, status (kodiert | keine_domaene | keine_wissensfrage), domains (';'-separated domain IDs).
+question_id,status,domains
+Q0012,kodiert,D03
+Q0018,kodiert,D02
+Q0021,kodiert,D04
+Q0023,kodiert,D05
+Q0027,keine_wissensfrage,
+Q0038,keine_domaene,
+Q0042,kodiert,D02
+Q0048,kodiert,D04

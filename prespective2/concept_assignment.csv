@@ -1,0 +1,106 @@
+concept_id;run;min_cluster_size;name;criterion;cluster;cluster_size;outlier_only;category;domain_id
+C20-L01;lloom_c20_seeded;20;Care Grade Eligibility;Does the text inquire about the criteria or eligibility for a specific German Pflegegrad or related care level?;outliers;395;yes;domain;D04
+C20-L02;lloom_c20_seeded;20;Allowed Uses & Billing;Does the query concern which services or costs (e.g., childcare, kindergarten) can be billed to a personal budget?;0;30;no;domain;D05
+C20-L03;lloom_c20_seeded;20;Entlastungsbetrag Details;Does the text ask about the amount, eligibility, or permissible uses of the Entlastungsbetrag (relief contribution) within the German long‑term care system?;1;82;no;domain;D01
+C20-L04;lloom_c20_seeded;20;Verhinderungspflege Process;Is the query about the definition, eligibility criteria, application steps, billing procedure, or monetary limits for Verhinderungspflege?;1;82;no;domain;D01
+C20-L05;lloom_c20_seeded;20;Pflegegeld Information;Does the example concern the definition, eligibility, amount, timing, or upcoming regulatory changes of Pflegegeld?;1;82;no;domain;D01
+C20-L06;lloom_c20_seeded;20;Pflegegrad Benefits;Is the question related to benefits, criteria, differences, or review intervals for specific Pflegegrad levels?;1;82;no;domain;D04
+C20-L07;lloom_c20_seeded;20;Pflegeunterstützungsgeld & Pflegesachleistungen;Does the text inquire about the purpose, calculation, eligibility, or application process for Pflegeunterstützungsgeld or Pflegesachleistungen?;1;82;no;domain;D01
+C20-L08;lloom_c20_seeded;20;Eligibility for Kindergarten Aid;Does the query ask whether a child qualifies for or is entitled to kindergarten assistance or special education support?;2;25;no;domain;D05
+C20-L09;lloom_c20_seeded;20;Alternative Arrangements;Does the question involve alternatives or options when regular school/kindergarten services are unavailable, such as staff absence or school cancellation?;2;25;no;domain;D05
+C20-L10;lloom_c20_seeded;20;Form and Application Retrieval;Is the user asking how to locate, obtain, or correctly complete a specific form or application?;3;51;no;question type;
+C20-L11;lloom_c20_seeded;20;Eligibility & Availability;Is the query focused on whether a particular assistance service is available, who is eligible for it, or why it may be unavailable?;4;50;no;question type;
+C20-L12;lloom_c20_seeded;20;Application Procedure;Does the user ask how to apply for, request, or obtain an assistance service or assistive device, including required steps or documentation?;4;50;no;domain;D09
+C20-L13;lloom_c20_seeded;20;Assistive Definition;Does the inquiry seek a definition, classification, or qualification of a tool, device, or type of assistance (e.g., what counts as an assistive device)?;4;50;no;domain;D09
+C20-L14;lloom_c20_seeded;20;Eligibility Criteria;Does the text specify who qualifies for caregiver or family care leave (e.g., registration, relationship, employment status)?;5;34;no;domain;D02
+C20-L15;lloom_c20_seeded;20;Application Procedure;Does the text describe the steps, forms, or deadlines required to apply for family care or caregiver leave?;5;34;no;domain;D02
+C20-L16;lloom_c20_seeded;20;Employment Protection;Does the text address employee rights, employer obligations, or termination protections related to caregiving leave?;5;34;no;domain;D02
+C20-L17;lloom_c20_seeded;20;Eligibility Criteria;Does the query ask whether a person qualifies for child sick leave or extra child sick days under specific conditions such as disability, civil service status, or child’s age?;6;54;no;domain;D03
+C20-L18;lloom_c20_seeded;20;Number of Days;Is the question about how many child sick leave days are permitted, how they are counted, or the total entitlement per calendar year?;6;54;no;domain;D03
+C20-L19;lloom_c20_seeded;20;Exhausted Leave Options;Does the inquiry seek alternatives or consequences after all allocated child sick leave days have been used (e.g., unpaid leave, other benefits, risk of termination)?;6;54;no;domain;D03
+C20-L20;lloom_c20_seeded;20;Special Additional Leave;Is the question about special or supplemental leave types related to a child’s illness, such as intensive‑therapy leave, hospital accompaniment, or converting leave to vacation credit?;6;54;no;domain;D13
+C20-L21;lloom_c20_seeded;20;Care Service Coverage;Does the query ask whether health or care insurance covers a specific medical or caregiving service (e.g., intensive therapy, home intensive care, long‑term care)?;7;24;no;domain;D14
+C20-L22;lloom_c20_seeded;20;Private vs Statutory Status;Is the text asking about the type of insurance (private vs statutory) held by an individual or family member and the resulting rights or obligations?;7;24;no;domain;D11
+C20-L23;lloom_c20_seeded;20;Financial Contribution Responsibility;Is the inquiry about who must pay insurance contributions or how to maintain coverage when income changes (e.g., reduced income, self‑employment)?;7;24;no;domain;D11
+C20-L24;lloom_c20_seeded;20;Specific Benefit Eligibility;Does the example ask whether a particular insurance benefit or financial aid (e.g., replacement care, care‑insurance benefits) is available to the requester?;7;24;no;domain;D01
+C20-L25;lloom_c20_seeded;20;Tax Exemption Rules;Does the inquiry concern tax exemption, tax‑free status, or tax‑related amounts for care‑related payments or substitute caregiver fees?;8;56;no;domain;D18
+C20-L26;lloom_c20_seeded;20;Allowance Reduction/Offset;Is the user asking about possible reductions, offsets, or deductions from the care allowance caused by other benefits or earnings?;8;56;no;domain;D01
+C20-L27;lloom_c20_seeded;20;Application & Claim Process;Does the question involve the procedural steps for applying, increasing, or retroactively claiming a care allowance or related benefit?;8;56;no;domain;D01
+C20-L28;lloom_c20_seeded;20;Reduced Hours Compensation;Does the question ask whether a person can keep the same income or receive financial compensation when working fewer hours?;9;22;no;domain;D02
+C20-L29;lloom_c20_seeded;20;Caregiver Work Hour Limits;Is the inquiry about the maximum number of work hours a caregiver may work, often linked to a specific Pflegegrad or care level?;9;22;no;domain;D17
+C20-L30;lloom_c20_seeded;20;Pflegegrad Care Hours Requirement;Is the question focused on how many weekly care hours are required for a given Pflegegrad or care level?;9;22;no;domain;D04
+C20-L31;lloom_c20_seeded;20;Rights When Provider Underdelivers;Does the user ask about legal rights or remedies when a care provider fails to deliver the agreed‑upon hours or when the caregiver needs to adjust work for caregiving?;9;22;no;domain;D15
+C20-L32;lloom_c20_seeded;20;Care Level Eligibility;Does the text inquire about how to determine or assess a child's eligibility for a specific care level?;10;20;no;domain;D04
+C20-L33;lloom_c20_seeded;20;Benefit Entitlements;Is the question about the rights, payments, or compensations a child receives at a given care level?;10;20;no;domain;D01
+C20-L34;lloom_c20_seeded;20;Procedural Requirements;Does the text describe required procedures, such as medical assessments or filing specific requests, for child care services?;10;20;no;domain;D04
+C20-L35;lloom_c20_seeded;20;Disability Care Services;Does the example request information about care, leisure, or travel services for a disabled child?;11;39;no;domain;D06
+C20-L36;lloom_c20_seeded;20;Medical Condition Guidance;Is the user seeking medical advice, risk information, or therapy recommendations for a specific child health condition?;11;39;no;domain;D08
+C20-L37;lloom_c20_seeded;20;Educational Support & Accommodations;Does the question pertain to school or kindergarten support, accommodations, or eligibility for a disabled child?;11;39;no;domain;D10
+C20-L38;lloom_c20_seeded;20;Provider Institution Locator;Is the user looking to locate a specific institution, clinic, or professional that serves disabled children?;11;39;no;domain;D08
+C20-L39;lloom_c20_seeded;20;Special Employment Situations;Does the text discuss atypical employment scenarios such as hiring foster parents, clubs, or conflicting job offers related to caregiving?;12;20;no;domain;D02
+C20-L40;lloom_c20_seeded;20;Single Parent Support;Does the text describe support options specifically for single parents or single mothers who are caregivers?;13;21;no;domain;D06
+C20-L41;lloom_c20_seeded;20;Ill Child Caregiver;Is the focus on assistance for caregivers (especially mothers) caring for a child with an illness or disability?;13;21;no;domain;D06
+C20-L42;lloom_c20_seeded;20;Financial Aid for Caregivers;Is the content about financial assistance, alternative funding, or monetary aid for caregiving parents?;13;21;no;domain;D07
+C20-L43;lloom_c20_seeded;20;Application Process;Is the user asking how to apply for a care‑related benefit or personal budget, including required steps and documents?;Ausreißer (50 %), 0 (50 %);395;no;question type;
+C20-L44;lloom_c20_seeded;20;Service Application;Does the query seek the steps to request or apply for a specific support service?;2 (50 %), Ausreißer (50 %);25;no;question type;
+C20-L45;lloom_c20_seeded;20;Eligibility Determination;Does the user want to know whether a person or situation meets the criteria for a particular benefit or service?;0 (50 %), 8 (50 %);30;no;question type;
+C20-L46;lloom_c20_seeded;20;Eligibility Criteria;Is the question about who qualifies for a benefit, service, or leave, covering income, relationship, or other requirements?;0;30;no;question type;
+C20-L47;lloom_c20_seeded;20;Financial Details;Is the inquiry about monetary amounts, billing, or compensation related to care benefits or services?;Ausreißer (50 %), 4 (50 %);395;no;question type;
+C20-L48;lloom_c20_seeded;20;Service Limits;Is the user asking about allowed duration, frequency, or hourly limits for a care service or leave?;Ausreißer (50 %), 5 (50 %);395;no;question type;
+C20-L49;lloom_c20_seeded;20;Provider Contact;Does the user need information on where to find or contact the provider of a care or support service?;Ausreißer (50 %), 4 (50 %);395;no;question type;
+C20-L50;lloom_c20_seeded;20;Appeal Process;Is the user requesting step‑by‑step instructions to file an objection, appeal, or similar legal request?;3 (50 %), 7 (50 %);51;no;domain;D12
+C20-L51;lloom_c20_seeded;20;Timing Inquiry;Is the question about deadlines, timing, or when to submit an application or take action?;3 (50 %), 10 (50 %);51;no;question type;
+C20-L52;lloom_c20_seeded;20;Definition Clarification;Is the user asking for a definition or explanation of a specific term or concept?;3 (50 %), 0 (50 %);51;no;question type;
+C20-L53;lloom_c20_seeded;20;Legal Basis;Does the query seek the legal grounds or regulations governing a benefit or service?;3 (50 %), 2 (50 %);51;no;question type;
+C20-L54;lloom_c20_seeded;20;Funding Eligibility;Is the user asking whether a person or project qualifies for financial support or funding?;11 (50 %), 10 (50 %);39;no;question type;
+C20-L55;lloom_c20_seeded;20;Budget Calculation;Does the question involve how to determine the monetary amount of a personal budget or care funding?;8 (50 %), 0 (50 %);56;no;question type;
+C20-L56;lloom_c20_seeded;20;Employer Requirements;Is the inquiry about what an employer must approve or provide regarding leave, reduced hours, or caregiver rights?;9 (50 %), 6 (50 %);22;no;domain;D02
+C20-L57;lloom_c20_seeded;20;Respite Care;Does the user ask about temporary or special types of care leave, such as respite or substitute care?;13 (50 %), 5 (50 %);21;no;domain;D01
+C20-L58;lloom_c20_seeded;20;Emotional Support;Is the query about counseling, mental‑health, or burnout assistance for caregivers?;13 (50 %), 12 (50 %);21;no;domain;D16
+C20-L59;lloom_c20_seeded;20;Access Services;Is the user seeking information on transportation or access provisions for attending childcare or school?;2 (50 %), 12 (50 %);25;no;domain;D10
+C20-L60;lloom_c20_seeded;20;Work‑Life Balance;Does the question involve balancing paid work with caregiving responsibilities and employer flexibility?;12;20;no;domain;D02
+C30-L01;lloom_c30_seeded;30;Care Level Eligibility;Does the query involve criteria, application steps, upgrades, downgrades, or diagnosis requirements for obtaining or changing a German Pflegegrad (care level)?;outliers;502;yes;domain;D04
+C30-L02;lloom_c30_seeded;30;Substitute Care Arrangements;Is the user asking about finding, applying for, or compensating a temporary/substitute caregiver (Verhinderungspflege) and related procedures?;outliers;502;yes;domain;D06
+C30-L03;lloom_c30_seeded;30;Personal Budget Guidance;"Does the question pertain to the definition, eligibility, application process, or permissible uses of a German ""Persönliches Budget"" (personal care budget)?";outliers;502;yes;domain;D05
+C30-L04;lloom_c30_seeded;30;School Integration Support;Does the example ask about school or kindergarten integration assistance (e.g., I‑Kraft, integration helpers, inclusion criteria) for children with care needs?;outliers;502;yes;domain;D05
+C30-L05;lloom_c30_seeded;30;Regional / Contact Info;Does the text ask for region‑specific rules, local contacts, or location‑based information related to German care services?;0;82;no;question type;
+C30-L06;lloom_c30_seeded;30;Objection Filing Guidance;Does the text ask for how to file, draft, or meet deadlines for a legal objection or appeal?;1;37;no;domain;D12
+C30-L07;lloom_c30_seeded;30;Statement Validity Assessment;Does the example involve evaluating whether a statement is correct, false, nonsense, or inaccurate?;1;37;no;meta;
+C30-L08;lloom_c30_seeded;30;Justification & Reasoning Request;Does the text ask for underlying reasons, justification, or additional explanations for a legal situation?;1;37;no;question type;
+C30-L09;lloom_c30_seeded;30;Extra Child Sick Days;Does the query ask whether the employee is eligible for additional child sick leave days (e.g., due to disability, civil‑service status, or other special circumstances)?;2;57;no;domain;D03
+C30-L10;lloom_c30_seeded;30;Post‑Exhaustion Options;Is the user seeking alternative leave options after the regular child sick‑leave allowance has been fully used?;2;57;no;domain;D03
+C30-L11;lloom_c30_seeded;30;Medical Appointment Leave;Is the inquiry about taking leave to attend a child's medical appointment, therapy, or hospital stay?;2;57;no;domain;D03
+C30-L12;lloom_c30_seeded;30;Legal Entitlement Rules;Does the example request information on the statutory rules governing child sick leave (e.g., number of days per year, age limits, legal entitlement)?;2;57;no;domain;D03
+C30-L13;lloom_c30_seeded;30;Provider Discovery;Does the text ask how to find, locate, or identify organizations, vendors, or groups that offer a specific assistance service?;3;36;no;question type;
+C30-L14;lloom_c30_seeded;30;Application Procedure;Is the user seeking guidance on the steps, forms, or processes required to apply for or request assistance?;3;36;no;question type;
+C30-L15;lloom_c30_seeded;30;Caregiver Leave Eligibility;Does the text inquire about eligibility, entitlement, or legal existence of family or caregiver leave?;4;144;no;domain;D02
+C30-L16;lloom_c30_seeded;30;Work Hours Adjustment;Is the text about reducing, limiting, or arranging work hours (part‑time, weekly limits) for caregiving purposes?;4;144;no;domain;D02
+C30-L17;lloom_c30_seeded;30;Financial & Social Benefits;Does the text request information on financial aid, social assistance, or benefit eligibility for caregivers?;4;144;no;domain;D07
+C30-L18;lloom_c30_seeded;30;Childcare Support Services;Is the text seeking guidance on childcare, respite care, or other support services for children with special needs?;4;144;no;domain;D06
+C30-L19;lloom_c30_seeded;30;Respite Eligibility;Is the query asking whether a person qualifies for or can receive respite or short‑term care benefits?;5;65;no;domain;D01
+C30-L20;lloom_c30_seeded;30;Application Process;Is the user seeking instructions on how to apply, claim, or request a care‑related benefit?;5;65;no;question type;
+C30-L21;lloom_c30_seeded;30;Billing Reimbursement;Does the example involve questions about billing, cost reimbursement, payer responsibility, or tax exemption for care services?;5;65;no;question type;
+C30-L22;lloom_c30_seeded;30;Application Process;Explain the steps, forms, and required documents to apply for a German care benefit or service.;0;82;no;question type;
+C30-L23;lloom_c30_seeded;30;Eligibility Determination;Determine whether a person meets the criteria to receive a specific German care benefit or assistance.;0 (50 %), 3 (50 %);82;no;question type;
+C30-L24;lloom_c30_seeded;30;Financial Support Overview;Describe the types of financial support, compensation, and funding sources available for German care services.;Ausreißer (50 %), 3 (50 %);502;no;domain;D01
+C30-L25;lloom_c30_seeded;30;Benefit Amount Details;Provide the monetary amounts, ceilings, and limits associated with a particular German care benefit.;0 (50 %), 5 (50 %);82;no;question type;
+C30-L26;lloom_c30_seeded;30;Benefit Definition & Type;Define the care‑related term and identify which specific benefit or service category it belongs to.;0 (50 %), 3 (50 %);82;no;question type;
+C30-L27;lloom_c30_seeded;30;Urgent Application Process;Outline the expedited procedure and deadlines for submitting an urgent care benefit application.;1 (50 %), 0 (50 %);37;no;question type;
+C30-L28;lloom_c30_seeded;30;Employer Responsibilities;Detail the obligations, rights, and protections of employers regarding employee care leave and related benefits.;2 (50 %), 4 (50 %);57;no;domain;D02
+C30-L29;lloom_c30_seeded;30;Legal Framework;Identify the applicable legal provisions and how they interact with other regulations for the requested care benefit.;1 (50 %), 5 (50 %);37;no;question type;
+C50-L01;lloom_c50_seeded;50;Caregiver Relief Eligibility;Does the query concern eligibility, amount, or usage rules for the caregiver relief amount (Verhinderungspflege) or related financial support?;outliers;581;yes;domain;D01
+C50-L02;lloom_c50_seeded;50;Care Level Application;Is the question about applying for, obtaining, or understanding rights and benefits of a specific Pflegegrad (care level) for a child or adult?;outliers;581;yes;domain;D04
+C50-L03;lloom_c50_seeded;50;Personal Budget Guidance;Does the text inquire about applying for, calculating, or using a personal budget (Persönliches Budget) for care‑related expenses?;outliers;581;yes;domain;D05
+C50-L04;lloom_c50_seeded;50;Eligibility Criteria;Does the text specify who is eligible or the qualification requirements for receiving a particular German care benefit?;0;81;no;question type;
+C50-L05;lloom_c50_seeded;50;Terminology Definitions;Is the text providing a definition, explanation, or distinction of a term related to the German care system (e.g., Verhinderungspflege, Entlastungsbetrag, Pflegezeit, Pflegegrad)?;0;81;no;question type;
+C50-L06;lloom_c50_seeded;50;Regional Specifics;Does the text refer to region‑specific rules, locations, or contacts for German care benefits (e.g., Hesse, North Rhine‑Westphalia, Saxony)?;0;81;no;question type;
+C50-L07;lloom_c50_seeded;50;Respite Care Eligibility;Does the user ask whether they or a caregiver qualify for respite or short‑term care services, including conditions or eligibility criteria?;1;117;no;domain;D01
+C50-L08;lloom_c50_seeded;50;Legal Regulatory Issues;Does the question involve legal rights, regulations, or compliance matters such as allowance reductions, employer obligations, or statutory limits?;1;117;no;question type;
+C50-L09;lloom_c50_seeded;50;Child Sick Leave Eligibility;Does the text ask whether a child qualifies for sick leave days, how many days are allowed, or if extra days can be granted (including for disabled children)?;2;144;no;domain;D03
+C50-L10;lloom_c50_seeded;50;Financial Benefits & Funding;Does the text request information about financial aid, benefits, or funding sources for child care or related services?;2;144;no;domain;D07
+C50-L11;lloom_c50_seeded;50;Specialized Care Access;Does the text seek locations, contacts, or availability of specialized medical or therapeutic services for children (e.g., palliative care, orthopaedic technicians)?;2;144;no;domain;D08
+C50-L12;lloom_c50_seeded;50;Care Level / Pflegegrad Eligibility;Does the text inquire about qualifying for a specific care level, Pflegegrad, or disability classification for a child?;2;144;no;domain;D04
+C50-L13;lloom_c50_seeded;50;Benefit Application;Is the user seeking the steps, forms, deadlines, or procedures to apply for or claim a German care‑related benefit?;0 (50 %), 1 (50 %);81;no;question type;
+C50-L14;lloom_c50_seeded;50;Benefit Amount;Does the text inquire about the monetary value, limits, or calculation method of a German care or respite benefit?;0 (50 %), 1 (50 %);81;no;question type;
+C50-L15;lloom_c50_seeded;50;Caregiver Employment;Is the question about employee rights, employer obligations, or work‑time adjustments for caregivers of sick or disabled persons?;Ausreißer (50 %), 2 (50 %);581;no;domain;D02
+C50-L16;lloom_c50_seeded;50;Service Access;Does the user want information on how to obtain, use, or identify the provider of a specific care assistance service?;Ausreißer (50 %), 1 (50 %);581;no;question type;

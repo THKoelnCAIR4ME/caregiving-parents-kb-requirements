@@ -1,0 +1,25 @@
+[project]
+name = "perspective2-pipeline"
+version = "0.1.0"
+description = "Supplement code: need-domain analysis of parent questions (ESWC 2027, Perspective 2)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "text-lloom==0.8.2.1",
+    "sentence-transformers==6.3.0",
+    "openai==1.109.1",
+    "pandas==3.1.1",
+    "numpy==2.0.2",
+    "openpyxl==3.1.5",
+    "pyyaml==6.0.4",
+    "nest-asyncio==1.6.0",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.uv]
+package = false

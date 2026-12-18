@@ -1,0 +1,135 @@
+# TEMPLATE of the frozen codebook (German) used in step 4. Not filled in this repository version:
+# the author inserts the frozen codebook here (or generates the file with scripts/import_codebook.py).
+# Steps 4-6 refuse to run while a field is empty.
+#
+# Per domain: id (D01...), name_de, name_en, definition, include, exclude. No example IDs, no example questions.
+# The coding prompt receives id, name (= name_de), definition, include and exclude of each domain.
+version: v1
+domains:
+  - id: D01
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D02
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D03
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D04
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D05
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D06
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D07
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D08
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D09
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D10
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D11
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D12
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D13
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D14
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D15
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D16
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D17
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D18
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D19
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+  - id: D20
+    name_de: ""
+    name_en: ""
+    definition: ""
+    include: ""
+    exclude: ""
+# Rest codes: not domains of the codebook; the model reports them through the output fields
+# no_knowledge_question (-> keine_wissensfrage) and an empty domain list (-> keine_domaene), see the coding prompt.
+rest_codes:
+  - id: keine_wissensfrage
+    definition: Gruß, Dank, Test, Frage nach Funktionen des Chatbots oder Kommentar bzw. Meinungsäußerung ohne erkennbaren Wissensbedarf (Regel 5 des Kodierprompts).
+  - id: keine_domaene
+    definition: Wissensfrage, bei der keine Domäne des Codebuchs passt; das Modell beschreibt in höchstens fünf Wörtern, welches Wissensgebiet fehlt (Regel 6 des Kodierprompts).

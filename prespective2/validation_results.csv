@@ -1,0 +1,67 @@
+model;role;domain_id;need_domain;positives_reference;positives_model;tp;fp;fn;precision;recall;f1;alpha;rating
+GPT-5.5;main run;D01;Long-term care insurance benefits;24;23;23;0;1;1.000;0.958;0.979;0.972;reliable
+GPT-5.5;main run;D02;Employment law for caregivers;12;12;11;1;1;0.917;0.917;0.917;0.906;reliable
+GPT-5.5;main run;D03;Leave for a sick child;7;8;7;1;0;0.875;1.000;0.933;0.928;reliable
+GPT-5.5;main run;D04;Care level and needs assessment;5;5;5;0;0;1.000;1.000;1.000;1.000;reliable
+GPT-5.5;main run;D05;Disability participation law;9;9;9;0;0;1.000;1.000;1.000;1.000;reliable
+GPT-5.5;main run;D06;Respite and childcare services;16;17;16;1;0;0.941;1.000;0.970;0.964;reliable
+GPT-5.5;main run;D07;Cross-scheme financial support;3;3;3;0;0;1.000;1.000;1.000;1.000;not assessable
+GPT-5.5;main run;D08;Medical and therapeutic care;3;3;3;0;0;1.000;1.000;1.000;1.000;not assessable
+GPT-5.5;main run;D09;Assistive device provision;1;1;1;0;0;1.000;1.000;1.000;1.000;not assessable
+GPT-5.5;main run;D10;Daycare and school inclusion;1;2;1;1;0;0.500;1.000;0.667;0.663;not assessable
+GPT-5.5;main run;D11;Health insurance status and contributions;0;0;0;0;0;;;;;not assessable
+GPT-5.5;main run;D12;Legal remedies in social law;3;3;3;0;0;1.000;1.000;1.000;1.000;not assessable
+GPT-5.5;main run;D13;Civil service law for caregivers;0;0;0;0;0;;;;;not assessable
+GPT-5.5;main run;D14;Statutory health insurance benefits;4;3;3;0;1;1.000;0.750;0.857;0.853;not assessable
+GPT-5.5;main run;D15;Care contract law;0;0;0;0;0;;;;;not assessable
+GPT-5.5;main run;D16;Psychosocial support;0;0;0;0;0;;;;;not assessable
+GPT-5.5;main run;D17;Social security of caregivers;6;6;6;0;0;1.000;1.000;1.000;1.000;reliable
+GPT-5.5;main run;D18;Tax law in caregiving;0;0;0;0;0;;;;;not assessable
+GPT-5.5;main run;D19;Income support and minimum-income benefits;2;2;2;0;0;1.000;1.000;1.000;1.000;not assessable
+GPT-5.5;main run;D20;Everyday developmental support for children;1;1;1;0;0;1.000;1.000;1.000;1.000;not assessable
+GPT-5.5;main run;no_knowledge_question;residual code: no knowledge question;3;3;2;1;1;;;;;
+GPT-5.5;main run;macro;macro-F1 over the 7 assessable domains;;;;;;;;0.971;;
+gpt-oss-120b;comparison run;D01;Long-term care insurance benefits;24;29;23;6;1;0.793;0.958;0.868;0.821;reliable
+gpt-oss-120b;comparison run;D02;Employment law for caregivers;12;13;12;1;0;0.923;1.000;0.960;0.955;reliable
+gpt-oss-120b;comparison run;D03;Leave for a sick child;7;5;5;0;2;1.000;0.714;0.833;0.824;reliable
+gpt-oss-120b;comparison run;D04;Care level and needs assessment;5;6;5;1;0;0.833;1.000;0.909;0.904;reliable
+gpt-oss-120b;comparison run;D05;Disability participation law;9;11;9;2;0;0.818;1.000;0.900;0.889;reliable
+gpt-oss-120b;comparison run;D06;Respite and childcare services;16;11;11;0;5;1.000;0.688;0.815;0.787;provisional
+gpt-oss-120b;comparison run;D07;Cross-scheme financial support;3;6;3;3;0;0.500;1.000;0.667;0.653;not assessable
+gpt-oss-120b;comparison run;D08;Medical and therapeutic care;3;2;2;0;1;1.000;0.667;0.800;0.796;not assessable
+gpt-oss-120b;comparison run;D09;Assistive device provision;1;0;0;0;1;;0;;0;not assessable
+gpt-oss-120b;comparison run;D10;Daycare and school inclusion;1;1;1;0;0;1.000;1.000;1.000;1.000;not assessable
+gpt-oss-120b;comparison run;D11;Health insurance status and contributions;0;0;0;0;0;;;;;not assessable
+gpt-oss-120b;comparison run;D12;Legal remedies in social law;3;2;2;0;1;1.000;0.667;0.800;0.796;not assessable
+gpt-oss-120b;comparison run;D13;Civil service law for caregivers;0;0;0;0;0;;;;;not assessable
+gpt-oss-120b;comparison run;D14;Statutory health insurance benefits;4;6;3;3;1;0.500;0.750;0.600;0.581;not assessable
+gpt-oss-120b;comparison run;D15;Care contract law;0;0;0;0;0;;;;;not assessable
+gpt-oss-120b;comparison run;D16;Psychosocial support;0;0;0;0;0;;;;;not assessable
+gpt-oss-120b;comparison run;D17;Social security of caregivers;6;6;6;0;0;1.000;1.000;1.000;1.000;reliable
+gpt-oss-120b;comparison run;D18;Tax law in caregiving;0;0;0;0;0;;;;;not assessable
+gpt-oss-120b;comparison run;D19;Income support and minimum-income benefits;2;3;2;1;0;0.667;1.000;0.800;0.796;not assessable
+gpt-oss-120b;comparison run;D20;Everyday developmental support for children;1;1;1;0;0;1.000;1.000;1.000;1.000;not assessable
+gpt-oss-120b;comparison run;no_knowledge_question;residual code: no knowledge question;3;2;1;1;2;;;;;
+gpt-oss-120b;comparison run;macro;macro-F1 over the 7 assessable domains;;;;;;;;0.898;;
+Mistral Small 4 (119B);comparison run;D01;Long-term care insurance benefits;24;33;23;10;1;0.697;0.958;0.807;0.731;provisional
+Mistral Small 4 (119B);comparison run;D02;Employment law for caregivers;12;14;10;4;2;0.714;0.833;0.769;0.736;provisional
+Mistral Small 4 (119B);comparison run;D03;Leave for a sick child;7;8;4;4;3;0.500;0.571;0.533;0.498;unreliable
+Mistral Small 4 (119B);comparison run;D04;Care level and needs assessment;5;5;5;0;0;1.000;1.000;1.000;1.000;reliable
+Mistral Small 4 (119B);comparison run;D05;Disability participation law;9;11;9;2;0;0.818;1.000;0.900;0.889;reliable
+Mistral Small 4 (119B);comparison run;D06;Respite and childcare services;16;11;10;1;6;0.909;0.625;0.741;0.702;provisional
+Mistral Small 4 (119B);comparison run;D07;Cross-scheme financial support;3;5;2;3;1;0.400;0.667;0.500;0.482;not assessable
+Mistral Small 4 (119B);comparison run;D08;Medical and therapeutic care;3;1;1;0;2;1.000;0.333;0.500;0.492;not assessable
+Mistral Small 4 (119B);comparison run;D09;Assistive device provision;1;0;0;0;1;;0;;0;not assessable
+Mistral Small 4 (119B);comparison run;D10;Daycare and school inclusion;1;1;1;0;0;1.000;1.000;1.000;1.000;not assessable
+Mistral Small 4 (119B);comparison run;D11;Health insurance status and contributions;0;0;0;0;0;;;;;not assessable
+Mistral Small 4 (119B);comparison run;D12;Legal remedies in social law;3;3;3;0;0;1.000;1.000;1.000;1.000;not assessable
+Mistral Small 4 (119B);comparison run;D13;Civil service law for caregivers;0;0;0;0;0;;;;;not assessable
+Mistral Small 4 (119B);comparison run;D14;Statutory health insurance benefits;4;7;3;4;1;0.429;0.750;0.545;0.521;not assessable
+Mistral Small 4 (119B);comparison run;D15;Care contract law;0;0;0;0;0;;;;;not assessable
+Mistral Small 4 (119B);comparison run;D16;Psychosocial support;0;1;0;1;0;0;;;0;not assessable
+Mistral Small 4 (119B);comparison run;D17;Social security of caregivers;6;6;6;0;0;1.000;1.000;1.000;1.000;reliable
+Mistral Small 4 (119B);comparison run;D18;Tax law in caregiving;0;1;0;1;0;0;;;0;not assessable
+Mistral Small 4 (119B);comparison run;D19;Income support and minimum-income benefits;2;2;2;0;0;1.000;1.000;1.000;1.000;not assessable
+Mistral Small 4 (119B);comparison run;D20;Everyday developmental support for children;1;1;1;0;0;1.000;1.000;1.000;1.000;not assessable
+Mistral Small 4 (119B);comparison run;no_knowledge_question;residual code: no knowledge question;3;4;3;1;0;;;;;
+Mistral Small 4 (119B);comparison run;macro;macro-F1 over the 7 assessable domains;;;;;;;;0.821;;

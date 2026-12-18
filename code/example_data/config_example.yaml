@@ -1,0 +1,14 @@
+# Configuration for the fictional example data. Extends config.yaml; only the differences are listed.
+# Used by run_all.sh --example and by the tests. The tiny corpus needs small cluster sizes and thresholds.
+extends: config.yaml
+paths:
+  workdir: work_example
+  input: example_data/questions_example.csv
+  codebook: example_data/codebook_example_de.yaml
+  reference_coding: example_data/reference_coding_example.csv
+validation_sample:
+  size: 8
+lloom:
+  min_cluster_sizes: [3, 4, 5]
+validation:
+  min_positives: 2

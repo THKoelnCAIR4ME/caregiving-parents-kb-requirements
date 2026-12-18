@@ -1,0 +1,39 @@
+# FICTIONAL example codebook (ausgedacht) for the example data; it has nothing to do with the real codebook.
+# Same structure as codebook/codebook_de.yaml.
+version: example
+domains:
+  - id: D01
+    name_de: Zuschüsse und Kostenübernahme (ausgedacht)
+    name_en: Subsidies and cost coverage (made up)
+    definition: Wissen über Zuschüsse und Kostenübernahmen der fiktiven Fantasia-Kasse.
+    include: Zuschüsse, Kostenübernahme, bezuschusste Geräte, Zahlungen der Fantasia-Kasse.
+    exclude: Formulare und Fristen eines Antrags (gehören zu D02).
+  - id: D02
+    name_de: Anträge und Widerspruch (ausgedacht)
+    name_en: Applications and objections (made up)
+    definition: Wissen über Antragsverfahren, Formulare, Fristen und Widersprüche bei der Fantasia-Kasse.
+    include: Formulare, Bearbeitungsdauer, Unterlagen, Bescheide, Widerspruch.
+    exclude: Die Höhe oder Art einer Leistung (gehört zu D01).
+  - id: D03
+    name_de: Schule und Förderkonzepte (ausgedacht)
+    name_en: School and support concepts (made up)
+    definition: Wissen über fiktive Schulen in Musterstadt, Förderkonzepte, Anmeldung und Schulbegleitung.
+    include: Schulplätze, Förderkonzept Blau, Anmeldung, Unterrichtsbegleitung, Schulweg.
+    exclude: Therapien (gehören zu D04).
+  - id: D04
+    name_de: Therapie und Förderung (ausgedacht)
+    name_en: Therapy and treatment (made up)
+    definition: Wissen über Therapien für die fiktive Bewegungsstörung Zappelitis und Therapieangebote vor Ort.
+    include: Übungen, Therapiehäufigkeit, Therapeuten in Musterstadt.
+    exclude: Die Kostenübernahme einer Therapie (gehört zu D01).
+  - id: D05
+    name_de: Betreuung und Entlastung (ausgedacht)
+    name_en: Care and respite (made up)
+    definition: Wissen über Entlastungsstunden, Betreuungsangebote und Betreuungskräfte.
+    include: Entlastungsstunden, Nachmittagsbetreuung, Betreuungskosten.
+    exclude: Freistellung vom Beruf (gehört zu keiner Domäne dieses Beispiels).
+rest_codes:
+  - id: keine_wissensfrage
+    definition: Gruß, Dank, Test, Frage nach Funktionen des Chatbots oder Kommentar ohne erkennbaren Wissensbedarf.
+  - id: keine_domaene
+    definition: Wissensfrage, zu der keine Domäne des Codebuchs passt.

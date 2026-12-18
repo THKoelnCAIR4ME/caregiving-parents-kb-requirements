@@ -1,0 +1,54 @@
+# FICTIONAL example data (ausgedacht): invented questions, invented sessions, no real people or institutions.
+# Same format as the real input: UTF-8, comma-separated, header row, columns id (session) and question.
+# Lines starting with '#' are ignored by the reader. Row order matters (context = preceding rows of a session).
+id,question
+S01,Hallo!
+S01,Wie beantrage ich bei der Fantasia-Kasse einen Zuschuss für ein Spielgerät?
+S01,Und wie lange dauert die Bearbeitung?
+S01,Welche Unterlagen muss ich für den Zuschuss mitschicken?
+S01,Danke!
+S02,Wie beantrage ich bei der Fantasia-Kasse einen Zuschuss für ein Spielgerät?
+S02,Gibt es eine Beratungsstelle in Musterstadt für Zuschussfragen?
+S02,Was kostet ein Beratungstermin bei der Beispielstelle?
+S02,
+S03,Welche Schule in Musterstadt bietet Plätze mit Förderkonzept Blau an?
+S03,Muss mein Kind für Förderkonzept Blau ein Gutachten vorlegen?
+S03,"Wer begleitet mein Kind im Unterricht, wenn es eine Begleitung braucht?"
+S03,Wie melde ich mein Kind an einer Beispielschule an?
+S04,Wie heißt das Formular für den Ausgedacht-Antrag?
+S04,Wo finde ich das Formular für den Ausgedacht-Antrag?
+S04,Wie lange gilt ein bewilligter Ausgedacht-Antrag?
+S04,"Was passiert, wenn der Ausgedacht-Antrag abgelehnt wird?"
+S04,Wie lege ich Widerspruch gegen einen abgelehnten Ausgedacht-Antrag ein?
+S05,Welche Übungen helfen bei einer fiktiven Bewegungsstörung namens Zappelitis?
+S05,Wie oft pro Woche sollte ein Kind mit Zappelitis eine Therapie bekommen?
+S05,Welche Therapeuten in Musterstadt behandeln Zappelitis?
+S05,Zahlt die Fantasia-Kasse die Therapie bei Zappelitis?
+S06,Kann ich Entlastungsstunden für die Betreuung am Nachmittag bekommen?
+S06,Wer bietet in Musterstadt Betreuung am Nachmittag an?
+S06,Wie viele Entlastungsstunden stehen mir im Jahr zu?
+S06,Was darf eine Betreuungskraft pro Stunde kosten?
+S07,Wie funktioniert dieser Chatbot?
+S07,Kannst du mir auch das Wetter in Musterstadt sagen?
+S07,Wie beantrage ich bei der Fantasia-Kasse einen Zuschuss für ein Spielgerät?
+S07,Welche Spielgeräte werden von der Fantasia-Kasse bezuschusst?
+S08,Wie bereite ich mein Kind auf einen Termin bei der Beispielstelle vor?
+S08,"Wie erkläre ich meinem Kind, was bei einem Gutachtertermin passiert?"
+S08,"Wie gehe ich damit um, wenn mein Kind vor Terminen große Angst hat?"
+S08,Wo finde ich in Musterstadt eine Elterngruppe zum Austausch?
+S09,"Muss ich dem Arbeitgeber mitteilen, dass ich wegen der Betreuung weniger arbeiten möchte?"
+S09,Wie viel Zeit darf ich laut Fantasia-Gesetz für die Betreuung freinehmen?
+S09,"Wie verändert sich meine Rente, wenn ich weniger arbeite?"
+S09,Gibt es einen Ausgleich für entgangenes Gehalt?
+S10,Was bedeutet die Abkürzung FBZ in einem Bescheid der Fantasia-Kasse?
+S10,Welche Frist gilt für den Widerspruch gegen einen Bescheid der Fantasia-Kasse?
+S10,Und wo schicke ich den Widerspruch hin?
+S10,Gibt es dafür ein Formular?
+S11,Welche Schule in Musterstadt bietet Plätze mit Förderkonzept Blau an?
+S11,Wie lange dauert das Anmeldeverfahren an einer Beispielschule?
+S11,Welche Hilfen gibt es für den Schulweg?
+S11,Zahlt die Fantasia-Kasse eine Fahrt zur Beispielschule?
+S12,Ich finde die Antworten hier ziemlich langsam.
+S12,"Wie kann ich mit meinem Kind verreisen, wenn es Zappelitis hat?"
+S12,Welche Reiseziele in der Nähe von Musterstadt sind für Familien mit Zappelitis geeignet?
+S12,Gibt es Zuschüsse für Familienurlaub bei der Fantasia-Kasse?
